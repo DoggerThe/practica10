@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name"> Tarea2Practica10</string>
+    <string name="title_main">Layouts y Componentes (Unidad 1.5)</string>
+    <string name="label_name">Nombre</string>
+    <string name="hint_name">Escribe tu nombre</string>
+    <string name="label_email">Correo</string>
+    <string name="hint_email">alguien@ejemplo.com</string>
+    <string name="label_city">Ciudad</string>
+    <string name="btn_save">Guardar</string>
+    <string name="msg_saved">Datos guardados correctamente</string>
+    <string name="cd_logo">Logo de la app</string>
+    <string name="err_name">Ingresa tu nombre</string>
+    <string name="err_email">Correo no válido</string>
+    <string name="label_subscribe">Suscribirme a noticias</string>
+</resources>
+
+
